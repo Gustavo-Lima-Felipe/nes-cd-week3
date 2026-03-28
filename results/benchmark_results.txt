@@ -1,0 +1,4 @@
+Vanilla Fit: 0.000364s
+Vanilla Predict: 1.473779s
+NumPy Fit: 0.000054s
+NumPy Predict: 0.068776s
